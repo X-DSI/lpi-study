@@ -118,13 +118,24 @@
 
 ### What I learned
 
--
+- Commands to inspect hardware: lspci and lsusb
+- Commands to manage kernel modules: lsmod and modprobe
+- Hardware related files and found in the pesudo-filesystem: /proc and /sys
+- Storage device related file are mounted to as the storage decive mount to: /dev
 
 ### Commands I ran
 
-| Command | What it does |
-|---------|--------------|
-|  |  |
+| Command                  | What it does                                                              |
+| ------------------------ | ------------------------------------------------------------------------- |
+| lspci                    | list all the pci Peripheral devices                                       |
+| lspci -s "Address" -k    | shows kernel modules that are in use with this pci device                 |
+| lsusb                    | list all the usb devices and ports that are available and connected       |
+| lsusb -v -d "ID"         | Gives more information about a specific usb device                        |
+| lsusb -t                 | shows the details as a hierarchial tree                                   |
+| lsmod                    | list all the loaded modules                                               |
+| modprobe -r "Modulename" | loads and unloads the modulename mentioned                                |
+| modinfo "Modulename"     | shows all the details about the module                                    |
+| modinfo -p "Modulename"  | Shows only the parameters and hide all other information about the Module |
 
 ### Struggled with / questions
 
@@ -133,30 +144,5 @@
 ### Checkpoint status
 
 - [ ]
-
 
 ---
-
-## 2026-12-15 · Tuesday · W_S_ · [session title here]
-
-**Objectives touched:**
-**Time:**
-
-### What I learned
-
--
-
-### Commands I ran
-
-| Command | What it does |
-|---------|--------------|
-|  |  |
-
-### Struggled with / questions
-
--
-
-### Checkpoint status
-
-- [ ]
-
