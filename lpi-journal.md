@@ -108,3 +108,55 @@
 ### Checkpoint status
 
 - [ ]
+
+---
+
+## 2026-12-15 · Tuesday · W_S_ · [session title here]
+
+**Objectives touched:**
+**Time:**
+
+### What I learned
+
+-
+
+### Commands I ran
+
+| Command | What it does |
+|---------|--------------|
+|  |  |
+
+### Struggled with / questions
+
+-
+
+### Checkpoint status
+
+- [ ]
+
+
+---
+
+## 2026-12-15 · Tuesday · W_S_ · [session title here]
+
+**Objectives touched:**
+**Time:**
+
+### What I learned
+
+-
+
+### Commands I ran
+
+| Command | What it does |
+|---------|--------------|
+|  |  |
+
+### Struggled with / questions
+
+-
+
+### Checkpoint status
+
+- [ ]
+
